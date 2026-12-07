@@ -4,6 +4,12 @@ PluginPulse is a free, read-only tracker of **public** plugin data. Once a day i
 
 ![PluginPulse logo](assets/logo.png)
 
+## Demo
+
+![PluginPulse local terminal demo](demos/pluginpulse.gif)
+
+Local terminal demo recorded Dec 2026; not tested inside the Grok app. Every command in it was really run in this repo on a Linux computer.
+
 ## Project status: done, pending, uncertain
 **Done**
 - 2026-10-21: v1.0.2 fixes the movers-and-shakers skill front matter (quoted description so strict YAML parsers load it).
